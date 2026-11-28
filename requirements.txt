@@ -1,0 +1,18 @@
+# Direct dependencies recorded in both executed analysis archives.
+# Python 3.13.16; Linux x86_64. Not a complete transitive dependency lock.
+# Install in a compatible clean environment; existing notebooks do not enforce these pins.
+joblib==1.6.0
+lightgbm==4.6.0
+lime==0.2.0.1
+matplotlib==3.10.0
+numpy==2.4.6
+openjij==0.13.0
+openpyxl==3.1.5
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy==1.18.1
+seaborn==0.13.2
+shap==0.54.1
+statsmodels==0.15.0
+tensorflow==2.21.0
+xgboost==3.4.1
